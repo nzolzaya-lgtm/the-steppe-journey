@@ -1,0 +1,15 @@
+{
+  "name": "steppe-journey",
+  "version": "1.0.0",
+  "description": "Steppe Journey - Interactive Streamlit app about Eurasian Steppe history",
+  "main": "app.py",
+  "scripts": {
+    "start": "streamlit run app.py",
+    "build": "python build.py"
+  },
+  "dependencies": {
+    "streamlit": "^1.28.0",
+    "pandas": "^2.0.0",
+    "plotly": "^5.17.0"
+  }
+}
